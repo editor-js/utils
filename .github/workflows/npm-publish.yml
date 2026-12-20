@@ -1,7 +1,8 @@
 name: Publish all packages to NPM
 
 permissions:
-  id-token: write 
+  contents: read
+  id-token: write
 
 on:
   push:
@@ -12,29 +13,15 @@ on:
       CODEX_BOT_NOTIFY_EDITORJS_PUBLIC_CHAT:
         required: true
 
-env:
-  NOTIFY_WEBHOOK_LINK: ${{ secrets.CODEX_BOT_NOTIFY_EDITORJS_PUBLIC_CHAT }}
-
 jobs:
   publish:
     runs-on: ubuntu-latest
-
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
-          always-auth: true
-          node-version: 22.1.0
-          registry-url: 'https://registry.npmjs.org/'
-
-      - name: Install dependencies
-        run: yarn install
-
-      - name: Create .yarnrc.yml and publish packages
-        run: |
-          echo "npmAuthToken: ${{ secrets.NPM_TOKEN }}" >> .yarnrc.yml
-          yarn publish:ci
+          node-version: 22.14.0
+      - run: yarn install
+      - run: yarn publish:ci
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
           NOTIFY_WEBHOOK: ${{ secrets.CODEX_BOT_NOTIFY_EDITORJS_PUBLIC_CHAT }}
