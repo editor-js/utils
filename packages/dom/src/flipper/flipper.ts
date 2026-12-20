@@ -118,7 +118,7 @@ export class Flipper {
   /**
    * Array of keys (codes) that is handled by Flipper
    * Used to:
-   *  - preventDefault only for this keys, not all keydowns (@see constructor)
+   *  - preventDefault only for this keys, not all keydowns (@see constructor); Enter only when an item is focused
    *  - to skip external behaviours only for these keys, when filler is activated (@see BlockEvents@arrowRightAndDown)
    */
   public static get usedKeys(): number[] {
@@ -269,9 +269,13 @@ export class Flipper {
 
     /**
      * Prevent only used keys default behaviour
-     * (allows to navigate by ARROW DOWN, for example)
+     * (allows to navigate by ARROW DOWN, for example).
+     *
+     * Enter is left to handleEnterPress(): it is only taken over when an item is focused,
+     * otherwise it passes through, so Enter keeps working in the text an inline popover sits over.
+     * A popover that wants Enter to act as soon as it opens should focus an item.
      */
-    if (Flipper.usedKeys.includes(event.keyCode)) {
+    if (Flipper.usedKeys.includes(event.keyCode) && event.keyCode !== keyCodes.ENTER) {
       event.preventDefault();
     }
 
@@ -322,7 +326,8 @@ export class Flipper {
   }
 
   /**
-   * Enter press will click current item if flipper is activated
+   * Enter press will click current item if flipper is activated.
+   * Without a focused item Enter is not prevented and reaches the page as usual
    * @param event - enter keydown event
    */
   private handleEnterPress(event: KeyboardEvent): void {
