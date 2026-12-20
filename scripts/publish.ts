@@ -57,11 +57,38 @@ let command = 'yarn npm publish --access public --tolerate-republish';
 const packages = getPackages();
 
 /**
+ * Error thrown by execSync when the command exits with a non-zero code
+ */
+interface ExecError extends Error {
+  /**
+   * Captured output of the command
+   */
+  stdout?: string;
+}
+
+/**
+ * Runs yarn npm publish in a package directory and returns its output.
+ * On failure prints the whole output before exiting: the error execSync throws is printed
+ * truncated, which cuts off the registry's message that comes after the list of packed files
+ * @param name - name of the package to publish
+ */
+function publish(name: string): string {
+  try {
+    return execSync(command, { cwd: path.join('packages', name.replace('@editorjs/', '')),
+      encoding: 'utf8' });
+  } catch (error) {
+    /** execSync already forwards stderr; yarn reports its errors on stdout, which is captured */
+    process.stdout.write((error as ExecError).stdout ?? '');
+
+    throw new Error(`Failed to publish ${name}, see yarn's output above`);
+  }
+}
+
+/**
  * For each package run yarn npm publish
  */
 for (const { name, version, link } of packages) {
-  const response = execSync(command, { cwd: path.join('packages', name.replace('@editorjs/', '')),
-    encoding: 'utf8' });
+  const response = publish(name);
 
   /**
    * If version of any package was updated, then notify, otherwise pass
