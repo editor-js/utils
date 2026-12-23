@@ -390,7 +390,8 @@ export class Flipper {
     this.setCaretToCurrentItem();
 
     if (this.iterator.currentItem) {
-      this.iterator.currentItem.scrollIntoViewIfNeeded();
+      /** 'nearest' does not scroll when the item is already fully visible */
+      this.iterator.currentItem.scrollIntoView({ block: 'nearest' });
     }
 
     this.flipCallbacks.forEach(cb => cb());
