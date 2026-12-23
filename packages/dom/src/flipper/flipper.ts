@@ -3,6 +3,16 @@ import { keyCodes, isFunction } from '@editorjs/helpers';
 import { canSetCaret } from '../canSetCaret';
 
 /**
+ * Element with the non-standard scrollIntoViewIfNeeded method, which Firefox doesn't have
+ */
+interface MaybeScrollableIfNeeded {
+  /**
+   * Scrolls the element to the center of the visible area, unless it is already visible
+   */
+  scrollIntoViewIfNeeded?: () => void;
+}
+
+/**
  * Flipper construction options
  */
 export interface FlipperOptions {
@@ -389,12 +399,26 @@ export class Flipper {
     this.updateFocus();
     this.setCaretToCurrentItem();
 
-    if (this.iterator.currentItem) {
-      /** 'nearest' does not scroll when the item is already fully visible */
-      this.iterator.currentItem.scrollIntoView({ block: 'nearest' });
-    }
+    this.scrollToCurrentItem();
 
     this.flipCallbacks.forEach(cb => cb());
+  }
+
+  /**
+   * Scrolls the current item into view if it is not fully visible
+   */
+  private scrollToCurrentItem(): void {
+    const currentItem: (HTMLElement & MaybeScrollableIfNeeded) | null = this.iterator.currentItem;
+
+    if (currentItem === null) {
+      return;
+    }
+
+    if (currentItem.scrollIntoViewIfNeeded !== undefined) {
+      currentItem.scrollIntoViewIfNeeded();
+    } else {
+      currentItem.scrollIntoView({ block: 'nearest' });
+    }
   }
 
   /**

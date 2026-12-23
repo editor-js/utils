@@ -131,6 +131,20 @@ describe('Flipper', () => {
       expect(onFlip).toHaveBeenCalledTimes(1);
     });
 
+    it('should prefer scrollIntoViewIfNeeded where the browser has it', () => {
+      const onFlip = vi.fn();
+      const scrollIntoView = vi.spyOn(items[0], 'scrollIntoView');
+      const scrollIntoViewIfNeeded = vi.fn();
+
+      Object.assign(items[0], { scrollIntoViewIfNeeded });
+      flipper.onFlip(onFlip);
+      pressKey(keyCodes.DOWN);
+
+      expect(scrollIntoViewIfNeeded).toHaveBeenCalledTimes(1);
+      expect(scrollIntoView).not.toHaveBeenCalled();
+      expect(onFlip).toHaveBeenCalledTimes(1);
+    });
+
     it('should leave Shift+arrow to the browser for extending a text selection', () => {
       const event = pressKey(keyCodes.UP, true);
 
