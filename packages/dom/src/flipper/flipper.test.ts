@@ -3,7 +3,8 @@ import { keyCodes } from '@editorjs/helpers';
 import { Flipper } from './flipper';
 
 /**
- * Minimal stand-in for an item element: Flipper toggles a class on it, scrolls it into view and clicks it
+ * Minimal stand-in for an item element: Flipper toggles a class on it, scrolls it into view and clicks it.
+ * Only standard methods are stubbed, so that calling an engine-specific one fails here as it does in a browser without it
  * @param click - mock called when the item is clicked
  */
 function createItem(click: Mock): HTMLElement {
@@ -16,7 +17,7 @@ function createItem(click: Mock): HTMLElement {
       contains: (name: string) => classes.has(name),
     },
     click,
-    scrollIntoViewIfNeeded: vi.fn(),
+    scrollIntoView: vi.fn(),
   } as unknown as HTMLElement;
 }
 
@@ -117,6 +118,31 @@ describe('Flipper', () => {
 
       expect(event.defaultPrevented).toBe(true);
       expect(flipper.currentItem).toBe(items[0]);
+    });
+
+    it('should scroll the focused item into view and run the flip callbacks', () => {
+      const onFlip = vi.fn();
+      const scrollIntoView = vi.spyOn(items[0], 'scrollIntoView');
+
+      flipper.onFlip(onFlip);
+      pressKey(keyCodes.DOWN);
+
+      expect(scrollIntoView).toHaveBeenCalledWith({ block: 'nearest' });
+      expect(onFlip).toHaveBeenCalledTimes(1);
+    });
+
+    it('should prefer scrollIntoViewIfNeeded where the browser has it', () => {
+      const onFlip = vi.fn();
+      const scrollIntoView = vi.spyOn(items[0], 'scrollIntoView');
+      const scrollIntoViewIfNeeded = vi.fn();
+
+      Object.assign(items[0], { scrollIntoViewIfNeeded });
+      flipper.onFlip(onFlip);
+      pressKey(keyCodes.DOWN);
+
+      expect(scrollIntoViewIfNeeded).toHaveBeenCalledTimes(1);
+      expect(scrollIntoView).not.toHaveBeenCalled();
+      expect(onFlip).toHaveBeenCalledTimes(1);
     });
 
     it('should leave Shift+arrow to the browser for extending a text selection', () => {
