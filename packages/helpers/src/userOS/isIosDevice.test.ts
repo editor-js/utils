@@ -1,5 +1,5 @@
 import { describe, test, expect, vi } from 'vitest';
-import { isIosDevice } from './isIosDevice';
+import { isIosDevice } from './isIosDevice.js';
 
 describe('isIosDevice', () => {
   const mockNavigator = (platform: string, maxTouchPoints: number): void => {

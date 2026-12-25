@@ -1,1 +1,1 @@
-export { bem } from './bem';
+export { bem } from './bem.js';

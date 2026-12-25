@@ -1,3 +1,3 @@
-import { throttle } from './throttle';
+import { throttle } from './throttle.js';
 
 export { throttle };

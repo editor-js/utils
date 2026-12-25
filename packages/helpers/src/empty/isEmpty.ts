@@ -1,4 +1,4 @@
-import { notEmpty } from './notEmpty';
+import { notEmpty } from './notEmpty.js';
 
 /**
  * True if passed variable is null/undefined/''/{}

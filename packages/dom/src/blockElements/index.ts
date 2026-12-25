@@ -1,3 +1,3 @@
-import { blockElements } from './blockElements';
+import { blockElements } from './blockElements.js';
 
 export { blockElements };

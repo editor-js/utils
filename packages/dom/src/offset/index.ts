@@ -1,3 +1,3 @@
-import { offset } from './offset';
+import { offset } from './offset.js';
 
 export { offset };

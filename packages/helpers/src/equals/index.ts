@@ -1,3 +1,3 @@
-import { equals } from './equals';
+import { equals } from './equals.js';
 
 export { equals };

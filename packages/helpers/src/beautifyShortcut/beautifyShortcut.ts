@@ -1,4 +1,4 @@
-import { getUserOS } from '../userOS';
+import { getUserOS } from '../userOS/index.js';
 
 /**
  * Make shortcut command more human-readable

@@ -1,1 +1,1 @@
-export * from './domIterator';
+export * from './domIterator.js';

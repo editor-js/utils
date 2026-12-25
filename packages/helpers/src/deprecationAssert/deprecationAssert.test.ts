@@ -1,5 +1,5 @@
 import { describe, test, expect, vi } from 'vitest';
-import { deprecationAssert } from './deprecationAssert';
+import { deprecationAssert } from './deprecationAssert.js';
 
 describe('Test deprecationAssert function', () => {
   test.each([

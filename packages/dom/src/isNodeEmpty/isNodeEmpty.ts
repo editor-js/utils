@@ -1,7 +1,7 @@
-import { isLineBreakTag } from '../isLineBreakTag';
-import { isElement } from '../isElement';
-import { isNativeInput } from '../isNativeInput';
-import { isSingleTag } from '../isSingleTag';
+import { isLineBreakTag } from '../isLineBreakTag/index.js';
+import { isElement } from '../isElement/index.js';
+import { isNativeInput } from '../isNativeInput/index.js';
+import { isSingleTag } from '../isSingleTag/index.js';
 
 /**
  * Checks node if it is empty

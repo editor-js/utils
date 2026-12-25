@@ -1,3 +1,3 @@
-import { append } from './append';
+import { append } from './append.js';
 
 export { append };

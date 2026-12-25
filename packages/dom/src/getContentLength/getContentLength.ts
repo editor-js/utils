@@ -1,4 +1,4 @@
-import { isNativeInput } from '../isNativeInput';
+import { isNativeInput } from '../isNativeInput/index.js';
 
 /**
  * Return length of node`s text content

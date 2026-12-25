@@ -1,1 +1,1 @@
-export * from './flipper';
+export * from './flipper.js';

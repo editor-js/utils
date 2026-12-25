@@ -1,5 +1,5 @@
 import { describe, test, vi, expect } from 'vitest';
-import { getUserOS } from './getUserOS';
+import { getUserOS } from './getUserOS.js';
 
 describe('Test getUserOs function', () => {
   test.each([

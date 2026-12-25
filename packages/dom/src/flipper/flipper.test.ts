@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi, type Mock } from 'vitest';
 import { keyCodes } from '@editorjs/helpers';
-import { Flipper } from './flipper';
+import { Flipper } from './flipper.js';
 
 /**
  * Minimal stand-in for an item element: Flipper toggles a class on it, scrolls it into view and clicks it.

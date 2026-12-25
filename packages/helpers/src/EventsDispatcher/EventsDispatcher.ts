@@ -1,4 +1,4 @@
-import { isEmpty } from '../empty';
+import { isEmpty } from '../empty/index.js';
 
 /**
  * Event Dispatcher event listener

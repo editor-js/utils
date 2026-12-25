@@ -1,3 +1,3 @@
-import { getContenteditableSlice } from './getContenteditableSlice';
+import { getContenteditableSlice } from './getContenteditableSlice.js';
 
 export { getContenteditableSlice };

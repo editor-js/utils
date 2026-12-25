@@ -1,11 +1,11 @@
-import { checkContenteditableSliceForEmptiness } from './checkContenteditableSliceForEmptiness';
-import { getContenteditableSlice } from './getContenteditableSlice';
-import { focus } from './focus';
-import { getCaretNodeAndOffset } from './getCaretNodeAndOffset';
-import { getRange } from './getRange';
-import { isCaretAtEndOfInput } from './isCaretAtEndOfInput';
-import { isCaretAtStartOfInput } from './isCaretAtStartOfInput';
-import { save } from './save';
+import { checkContenteditableSliceForEmptiness } from './checkContenteditableSliceForEmptiness/index.js';
+import { getContenteditableSlice } from './getContenteditableSlice/index.js';
+import { focus } from './focus/index.js';
+import { getCaretNodeAndOffset } from './getCaretNodeAndOffset/index.js';
+import { getRange } from './getRange/index.js';
+import { isCaretAtEndOfInput } from './isCaretAtEndOfInput/index.js';
+import { isCaretAtStartOfInput } from './isCaretAtStartOfInput/index.js';
+import { save } from './save/index.js';
 
 export { checkContenteditableSliceForEmptiness,
   getContenteditableSlice,

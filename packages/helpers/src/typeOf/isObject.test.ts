@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { isObject } from './isObject';
+import { isObject } from './isObject.js';
 
 describe('Test isObject function', () => {
   test.each(

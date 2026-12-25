@@ -25,7 +25,7 @@ interface TooltipInstance {
   hide: ReturnType<typeof vi.fn>;
 }
 
-const tooltip = await import('./tooltip');
+const tooltip = await import('./tooltip.js');
 
 describe('tooltip', () => {
   afterEach(() => {

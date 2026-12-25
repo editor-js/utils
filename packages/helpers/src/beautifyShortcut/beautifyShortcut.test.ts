@@ -1,5 +1,5 @@
 import { test, describe, expect, vi, afterEach } from 'vitest';
-import { beautifyShortcut } from './beautifyShortcut';
+import { beautifyShortcut } from './beautifyShortcut.js';
 
 describe('Test beautifyShortcut function', () => {
   afterEach(() => {

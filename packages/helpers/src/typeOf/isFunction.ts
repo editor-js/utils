@@ -1,4 +1,4 @@
-import { typeOf } from './typeOf';
+import { typeOf } from './typeOf.js';
 
 /**
  * Check if passed variable is a function

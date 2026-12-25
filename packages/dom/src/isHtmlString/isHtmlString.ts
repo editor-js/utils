@@ -1,4 +1,4 @@
-import { make } from '../make';
+import { make } from '../make/index.js';
 
 /**
  * Check if string contains html elements

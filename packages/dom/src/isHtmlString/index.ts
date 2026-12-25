@@ -1,3 +1,3 @@
-import { isHTMLString } from './isHtmlString';
+import { isHTMLString } from './isHtmlString.js';
 
 export { isHTMLString };

@@ -1,5 +1,5 @@
 import { make } from '@editorjs/dom';
-import { getRange } from '../getRange/getRange';
+import { getRange } from '../getRange/getRange.js';
 
 /**
  * Saves caret position using hidden <span>

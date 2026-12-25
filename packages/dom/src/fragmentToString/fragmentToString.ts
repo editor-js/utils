@@ -1,4 +1,4 @@
-import { make } from '../make';
+import { make } from '../make/index.js';
 
 /**
  * Returns the HTML content of passed Document Fragment
