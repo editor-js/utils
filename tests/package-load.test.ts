@@ -10,6 +10,12 @@ import process from 'process';
 
 const ROOT = path.resolve(__dirname, '..');
 const packages = ['dom', 'helpers', 'caret'];
+// Node 22.12.0 made require(esm) available without a flag. Earlier 22.x releases
+// (including the 22.1.0 pinned in CI) need --experimental-require-module.
+const [nodeMajor, nodeMinor] = process.versions.node.split('.').map(Number);
+const requireEsmArgs = nodeMajor > 22 || (nodeMajor === 22 && nodeMinor >= 12)
+  ? []
+  : ['--experimental-require-module'];
 
 /**
  * Run node in the repository root and return its trimmed stdout.
@@ -38,6 +44,7 @@ describe('published package entries', () => {
 
     it(`@editorjs/${pkg} loads from a CommonJS require`, () => {
       const out = runNode([
+        ...requireEsmArgs,
         '-e',
         `console.log(Object.keys(require('@editorjs/${pkg}')).length);`,
       ]);
