@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { isUndefined } from './isUndefined';
+import { isUndefined } from './isUndefined.js';
 
 describe('Test isUndefined function', () => {
   test.each(

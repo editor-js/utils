@@ -1,3 +1,3 @@
-import { fragmentToString } from './fragmentToString';
+import { fragmentToString } from './fragmentToString.js';
 
 export { fragmentToString };

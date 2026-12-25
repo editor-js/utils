@@ -1,3 +1,3 @@
-import { cacheable } from './cacheable';
+import { cacheable } from './cacheable.js';
 
 export { cacheable };

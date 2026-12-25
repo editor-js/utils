@@ -1,4 +1,4 @@
-import { getUserOS } from './getUserOS';
-import { isIosDevice } from './isIosDevice';
+import { getUserOS } from './getUserOS.js';
+import { isIosDevice } from './isIosDevice.js';
 
 export { getUserOS, isIosDevice };

@@ -1,3 +1,3 @@
-import { isFragment } from './isFragment';
+import { isFragment } from './isFragment.js';
 
 export { isFragment };

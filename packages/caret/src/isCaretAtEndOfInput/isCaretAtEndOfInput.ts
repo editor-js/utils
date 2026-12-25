@@ -1,6 +1,6 @@
 import { getDeepestNode, isNativeInput } from '@editorjs/dom';
-import { getCaretNodeAndOffset } from '../getCaretNodeAndOffset';
-import { checkContenteditableSliceForEmptiness } from '../checkContenteditableSliceForEmptiness';
+import { getCaretNodeAndOffset } from '../getCaretNodeAndOffset/index.js';
+import { checkContenteditableSliceForEmptiness } from '../checkContenteditableSliceForEmptiness/index.js';
 
 /**
  * Checks if caret is at the end of the passed input

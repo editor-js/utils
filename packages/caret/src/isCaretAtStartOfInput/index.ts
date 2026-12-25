@@ -1,3 +1,3 @@
-import { isCaretAtStartOfInput } from './isCaretAtStartOfInput';
+import { isCaretAtStartOfInput } from './isCaretAtStartOfInput.js';
 
 export { isCaretAtStartOfInput };

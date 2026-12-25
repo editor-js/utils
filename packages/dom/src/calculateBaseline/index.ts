@@ -1,3 +1,3 @@
-import { calculateBaseline } from './calculateBaseline';
+import { calculateBaseline } from './calculateBaseline.js';
 
 export { calculateBaseline };

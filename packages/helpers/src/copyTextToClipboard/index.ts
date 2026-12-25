@@ -1,3 +1,3 @@
-import { copyTextToClipboard } from './copyTextToClipboard';
+import { copyTextToClipboard } from './copyTextToClipboard.js';
 
 export { copyTextToClipboard };

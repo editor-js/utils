@@ -1,3 +1,3 @@
-import { getContentLength } from './getContentLength';
+import { getContentLength } from './getContentLength.js';
 
 export { getContentLength };

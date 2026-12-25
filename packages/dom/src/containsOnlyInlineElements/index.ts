@@ -1,3 +1,3 @@
-import { containsOnlyInlineElements } from './containsOnlyInlineElements';
+import { containsOnlyInlineElements } from './containsOnlyInlineElements.js';
 
 export { containsOnlyInlineElements };

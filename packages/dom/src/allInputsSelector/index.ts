@@ -1,3 +1,3 @@
-import { allInputsSelector } from './allInputsSelector';
+import { allInputsSelector } from './allInputsSelector.js';
 
 export { allInputsSelector };

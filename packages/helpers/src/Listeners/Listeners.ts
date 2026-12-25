@@ -1,4 +1,4 @@
-import { generateId } from '../generateId';
+import { generateId } from '../generateId/index.js';
 
 /**
  * Event listener information

@@ -1,5 +1,5 @@
-import { isLeaf } from '../isLeaf';
-import { isNodeEmpty } from '../isNodeEmpty';
+import { isLeaf } from '../isLeaf/index.js';
+import { isNodeEmpty } from '../isNodeEmpty/index.js';
 
 /**
  * breadth-first search (BFS)

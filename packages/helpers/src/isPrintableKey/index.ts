@@ -1,3 +1,3 @@
-import { isPrintableKey } from './isPrintableKey';
+import { isPrintableKey } from './isPrintableKey.js';
 
 export { isPrintableKey };

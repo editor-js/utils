@@ -1,16 +1,16 @@
-import { cacheable } from './cacheable';
-import { beautifyShortcut } from './beautifyShortcut';
-import { capitalize } from './capitalize';
-import { copyTextToClipboard } from './copyTextToClipboard';
-import { debounce } from './debounce';
-import { deepMerge } from './deepMerge';
-import { deprecationAssert } from './deprecationAssert';
-import { isEmpty, notEmpty } from './empty';
-import { getValidUrl } from './getValidUrl';
-import { isPrintableKey } from './isPrintableKey';
-import { keyCodes, mouseButtons } from './keyCodes';
-import { PromiseQueue } from './promiseQueue';
-import { throttle } from './throttle';
+import { cacheable } from './cacheable/index.js';
+import { beautifyShortcut } from './beautifyShortcut/index.js';
+import { capitalize } from './capitalize/index.js';
+import { copyTextToClipboard } from './copyTextToClipboard/index.js';
+import { debounce } from './debounce/index.js';
+import { deepMerge } from './deepMerge/index.js';
+import { deprecationAssert } from './deprecationAssert/index.js';
+import { isEmpty, notEmpty } from './empty/index.js';
+import { getValidUrl } from './getValidUrl/index.js';
+import { isPrintableKey } from './isPrintableKey/index.js';
+import { keyCodes, mouseButtons } from './keyCodes/index.js';
+import { PromiseQueue } from './promiseQueue/index.js';
+import { throttle } from './throttle/index.js';
 import { typeOf,
   isBoolean,
   isClass,
@@ -19,15 +19,15 @@ import { typeOf,
   isObject,
   isPromise,
   isString,
-  isUndefined } from './typeOf';
-import { getUserOS, isIosDevice } from './userOS';
-import { delay } from './delay';
-import { generateId } from './generateId';
-import type { ListenerData } from './Listeners';
-import { Listeners } from './Listeners';
-import { tooltip } from './tooltip';
-import { bem } from './bem';
-import { EventsDispatcher } from './EventsDispatcher';
+  isUndefined } from './typeOf/index.js';
+import { getUserOS, isIosDevice } from './userOS/index.js';
+import { delay } from './delay/index.js';
+import { generateId } from './generateId/index.js';
+import type { ListenerData } from './Listeners/index.js';
+import { Listeners } from './Listeners/index.js';
+import { tooltip } from './tooltip/index.js';
+import { bem } from './bem/index.js';
+import { EventsDispatcher } from './EventsDispatcher/index.js';
 
 export type { ListenerData };
 export {

@@ -1,5 +1,5 @@
 import { isCollapsedWhitespaces } from '@editorjs/dom';
-import { getContenteditableSlice } from '../getContenteditableSlice/getContenteditableSlice';
+import { getContenteditableSlice } from '../getContenteditableSlice/getContenteditableSlice.js';
 
 /**
  * Checks content at left or right of the passed node for emptiness.

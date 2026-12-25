@@ -1,2 +1,2 @@
-import { debounce } from './debounce';
+import { debounce } from './debounce.js';
 export { debounce };

@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { typeOf } from './typeOf';
+import { typeOf } from './typeOf.js';
 
 describe('Test typeOf function', () => {
   test.each(

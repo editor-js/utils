@@ -1,5 +1,5 @@
 import { test, describe, expect, vi } from 'vitest';
-import { cacheable } from './cacheable';
+import { cacheable } from './cacheable.js';
 
 /**
  * Class for cachable decorator testing

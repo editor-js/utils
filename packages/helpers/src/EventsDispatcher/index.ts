@@ -1,1 +1,1 @@
-export * from './EventsDispatcher';
+export * from './EventsDispatcher.js';

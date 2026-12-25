@@ -1,3 +1,3 @@
-import { focus } from './focus';
+import { focus } from './focus.js';
 
 export { focus };

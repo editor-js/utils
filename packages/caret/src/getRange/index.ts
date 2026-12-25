@@ -1,3 +1,3 @@
-import { getRange } from './getRange';
+import { getRange } from './getRange.js';
 
 export { getRange };

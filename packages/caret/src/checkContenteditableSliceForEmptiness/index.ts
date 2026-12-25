@@ -1,3 +1,3 @@
-import { checkContenteditableSliceForEmptiness } from './checkContenteditableSliceForEmptiness';
+import { checkContenteditableSliceForEmptiness } from './checkContenteditableSliceForEmptiness.js';
 
 export { checkContenteditableSliceForEmptiness };

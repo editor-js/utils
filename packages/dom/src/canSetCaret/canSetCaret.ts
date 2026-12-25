@@ -1,5 +1,5 @@
-import { isNativeInput } from '../isNativeInput';
-import { isContentEditable } from '../isContentEditable';
+import { isNativeInput } from '../isNativeInput/index.js';
+import { isContentEditable } from '../isContentEditable/index.js';
 
 /**
  * Checks if we can set caret

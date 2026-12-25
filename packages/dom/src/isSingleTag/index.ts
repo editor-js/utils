@@ -1,3 +1,3 @@
-import { isSingleTag } from './isSingleTag';
+import { isSingleTag } from './isSingleTag.js';
 
 export { isSingleTag };

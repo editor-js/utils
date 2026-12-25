@@ -1,3 +1,3 @@
-import { make } from './make';
+import { make } from './make.js';
 
 export { make };

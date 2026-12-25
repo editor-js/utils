@@ -1,3 +1,3 @@
-import { getCaretNodeAndOffset } from './getCaretNodeAndOffset';
+import { getCaretNodeAndOffset } from './getCaretNodeAndOffset.js';
 
 export { getCaretNodeAndOffset };

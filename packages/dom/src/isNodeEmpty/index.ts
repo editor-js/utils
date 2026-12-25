@@ -1,3 +1,3 @@
-import { isNodeEmpty } from './isNodeEmpty';
+import { isNodeEmpty } from './isNodeEmpty.js';
 
 export { isNodeEmpty };

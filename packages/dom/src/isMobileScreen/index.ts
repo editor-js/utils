@@ -1,1 +1,1 @@
-export * from './isMobileScreen';
+export * from './isMobileScreen.js';

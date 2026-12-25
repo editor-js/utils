@@ -1,3 +1,3 @@
-import { isLeaf } from './isLeaf';
+import { isLeaf } from './isLeaf.js';
 
 export { isLeaf };

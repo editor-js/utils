@@ -1,3 +1,3 @@
-import { isNativeInput } from './isNativeInput';
+import { isNativeInput } from './isNativeInput.js';
 
 export { isNativeInput };

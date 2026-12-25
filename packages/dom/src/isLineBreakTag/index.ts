@@ -1,3 +1,3 @@
-import { isLineBreakTag } from './isLineBreakTag';
+import { isLineBreakTag } from './isLineBreakTag.js';
 
 export { isLineBreakTag };

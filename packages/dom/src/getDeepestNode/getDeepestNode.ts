@@ -1,6 +1,6 @@
-import { isNativeInput } from '../isNativeInput';
-import { isLineBreakTag } from '../isLineBreakTag';
-import { isSingleTag } from '../isSingleTag';
+import { isNativeInput } from '../isNativeInput/index.js';
+import { isLineBreakTag } from '../isLineBreakTag/index.js';
+import { isSingleTag } from '../isSingleTag/index.js';
 
 /**
  * Search for deepest node which is Leaf.

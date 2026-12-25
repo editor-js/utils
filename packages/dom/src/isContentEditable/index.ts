@@ -1,3 +1,3 @@
-import { isContentEditable } from './isContentEditable';
+import { isContentEditable } from './isContentEditable.js';
 
 export { isContentEditable };

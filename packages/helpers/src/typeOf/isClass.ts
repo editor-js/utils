@@ -1,4 +1,4 @@
-import { isFunction } from './isFunction';
+import { isFunction } from './isFunction.js';
 
 /**
  * Check if passed function is a class

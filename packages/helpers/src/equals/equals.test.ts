@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { equals } from './equals';
+import { equals } from './equals.js';
 
 describe('equals', () => {
   test.each(

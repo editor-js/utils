@@ -1,5 +1,5 @@
 import { test, describe, expect } from 'vitest';
-import { capitalize } from './capitalize';
+import { capitalize } from './capitalize.js';
 
 describe('Test capitalize function', () => {
   test.each(

@@ -1,4 +1,4 @@
-import { isObject } from '../typeOf';
+import { isObject } from '../typeOf/index.js';
 
 /**
  * Merge two objects recursively

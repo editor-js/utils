@@ -1,3 +1,3 @@
-import { canSetCaret } from './canSetCaret';
+import { canSetCaret } from './canSetCaret.js';
 
 export { canSetCaret };

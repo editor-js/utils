@@ -1,4 +1,4 @@
-import { notEmpty } from '../empty';
+import { notEmpty } from '../empty/index.js';
 /**
  * True if current device runs iOS
  */

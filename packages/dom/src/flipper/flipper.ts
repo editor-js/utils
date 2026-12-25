@@ -1,6 +1,6 @@
-import { DomIterator } from '../domIterator';
+import { DomIterator } from '../domIterator/index.js';
 import { keyCodes, isFunction } from '@editorjs/helpers';
-import { canSetCaret } from '../canSetCaret';
+import { canSetCaret } from '../canSetCaret/index.js';
 
 /**
  * Element with the non-standard scrollIntoViewIfNeeded method, which Firefox doesn't have

@@ -1,3 +1,3 @@
-import { prepend } from './prepend';
+import { prepend } from './prepend.js';
 
 export { prepend };

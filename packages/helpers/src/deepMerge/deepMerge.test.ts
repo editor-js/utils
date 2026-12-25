@@ -1,5 +1,5 @@
 import { test, describe, expect } from 'vitest';
-import { deepMerge } from './deepMerge';
+import { deepMerge } from './deepMerge.js';
 
 describe('Test deep merge function', () => {
   test.each(

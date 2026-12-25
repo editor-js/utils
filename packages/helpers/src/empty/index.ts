@@ -1,4 +1,4 @@
-import { notEmpty } from './notEmpty';
-import { isEmpty } from './isEmpty';
+import { notEmpty } from './notEmpty.js';
+import { isEmpty } from './isEmpty.js';
 
 export { notEmpty, isEmpty };
